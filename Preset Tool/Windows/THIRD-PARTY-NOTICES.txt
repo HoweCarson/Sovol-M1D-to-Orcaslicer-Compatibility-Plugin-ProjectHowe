@@ -1,0 +1,60 @@
+THIRD-PARTY NOTICES — M1D PRESET TOOL
+
+Project Howe's original plugin, installer, filament migrator, OPC codec,
+launchers and tests are licensed under GPL-3.0-only (see LICENSE).
+This license does not replace the licenses or rights of third-party
+components and does not license the printer assets or vendor presets.
+
+UI RUNTIME
+CustomTkinter 6.0.0 — MIT
+Copyright (c) 2023 Tom Schimansky
+https://github.com/TomSchimansky/CustomTkinter
+License: UI Runtime/customtkinter-6.0.0.dist-info/licenses/LICENSE
+The distribution metadata also mentions CC0; its included license text
+is MIT and is preserved in full. The bundled CustomTkinter shape font
+is part of that distribution.
+
+darkdetect 0.8.0 — BSD-3-Clause
+Copyright (c) 2019, Alberto Sottile
+https://github.com/albertosottile/darkdetect
+License: UI Runtime/darkdetect-0.8.0.dist-info/LICENSE
+
+packaging 26.4 — Apache-2.0 OR BSD-2-Clause
+https://github.com/pypa/packaging
+Licenses and copyright notices:
+UI Runtime/packaging-26.4.dist-info/licenses/
+
+ROBOTO FONTS
+Roboto-Regular.ttf and Roboto-Medium.ttf, version 2.137 (2017)
+Copyright 2011 Google Inc. All Rights Reserved.
+These original font files identify Apache-2.0 in their embedded metadata.
+https://github.com/googlefonts/roboto-2
+License: LICENSES/Apache-2.0.txt
+The fonts are distributed unmodified within UI Runtime/customtkinter/assets/fonts/Roboto/.
+
+ORCASLICER
+OrcaSlicer is an external AGPL-3.0 project:
+https://github.com/OrcaSlicer/OrcaSlicer
+The OPC codec is an independent implementation based on the upstream
+2.5.4 cache format and configuration definitions. compatibility_254.json
+includes reference definitions derived from OrcaSlicer 2.5.4 and
+user-supplied SovolSlicer M1D material profiles; Sovol.opc contains a
+modified OrcaSlicer vendor cache with additional converted M1D entries.
+Upstream portions retain their original licensing terms; see
+LICENSES/AGPL-3.0.txt for OrcaSlicer's license. Nothing here changes
+the terms of upstream work. Complete corresponding source and any
+required upstream notices for the vendor cache must be available
+when distributed under applicable open-source terms.
+
+SOVOL
+Sovol-supplied or derived portions of Native Installer/Sovol.opc and
+Filament Migrator/compatibility_254.json, along with the original
+printer cover, bed model and bed texture under Native Installer/Sovol/,
+are excluded from the Project Howe license. They retain the rights
+and terms of their respective copyright holders.
+https://www.sovol3d.com/
+https://wiki.sovol3d.com/en/M1D
+This private preparation assumes redistribution permission for these
+assets; it is not evidence that Sovol granted it. Confirm the actual
+permission or applicable license and any conditions before public
+distribution. No manufacturer endorsement is claimed.

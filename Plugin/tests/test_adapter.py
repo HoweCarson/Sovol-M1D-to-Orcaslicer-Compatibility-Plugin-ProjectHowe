@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Mock contract only. Does not establish OrcaSlicer runtime compatibility."""
 import hashlib
 import importlib.util

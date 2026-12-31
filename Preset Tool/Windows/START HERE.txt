@@ -53,3 +53,7 @@ exact vendor payload. CustomTkinter, darkdetect and packaging
 redistribution notices/licenses are retained in UI Runtime/*dist-info/.
 No firmware is included. The installer does not execute plugin code or
 automatically grant permissions. The included plugin is a development candidate; review the exported G-code before printing.
+
+LICENSING
+Original Project Howe software: GPL-3.0-only (see LICENSE).
+Bundled third-party components and assets retain their own terms; see THIRD-PARTY-NOTICES.txt and LICENSES/.

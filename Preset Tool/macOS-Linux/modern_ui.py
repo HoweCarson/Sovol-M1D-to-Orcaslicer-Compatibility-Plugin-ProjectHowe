@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Presentation-only CustomTkinter components; no preset or plugin operations."""
 from pathlib import Path
 import sys

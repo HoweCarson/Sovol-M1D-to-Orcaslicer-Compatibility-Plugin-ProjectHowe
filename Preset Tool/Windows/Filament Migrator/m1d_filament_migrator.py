@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Sovol M1D -> OrcaSlicer 2.5.4: local, non-destructive filament migration."""
 from __future__ import annotations
 import argparse

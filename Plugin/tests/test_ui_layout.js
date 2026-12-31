@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Project Howe
+
 // Embedded dock regression checks, runnable with Node alongside the Python tests.
 // Tiny DOM mock: only the operations used by the panel script are modeled.
 const assert = require('node:assert/strict');

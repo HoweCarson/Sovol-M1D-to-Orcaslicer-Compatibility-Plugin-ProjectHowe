@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Display-only statistics: exact Orca summary, no motion/extrusion rewriting."""
 import unittest
 import test_geometry

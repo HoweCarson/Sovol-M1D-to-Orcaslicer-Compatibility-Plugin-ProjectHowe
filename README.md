@@ -145,10 +145,12 @@ Thank you to everyone who has taken the time to test the plugin, provide feedbac
 
 ## License
 
-The original plugin source is licensed under the [GNU General Public License v3.0 only](LICENSE). This is an independent project and is not affiliated with or endorsed by Sovol or OrcaSlicer.
+The original Project Howe plugin, Preset Tool, native installer, filament migrator, OPC codec, launchers and tests are licensed under the [GNU General Public License v3.0 only](LICENSE) (GPL-3.0-only).
 
-The bundled UI Runtime contains CustomTkinter, darkdetect and packaging. Their original distribution and license files are retained. Sovol's vendor presets and original printer assets, including the bed model and texture, are not relicensed under the plugin license. The OPC codec implements the format using OrcaSlicer's documented source layout.
+OrcaSlicer, the bundled UI libraries, fonts, vendor presets, printer cover, model and texture retain their respective rights and licenses. The original third-party files and license notices are preserved. See the [third-party notices](Preset%20Tool/Windows/THIRD-PARTY-NOTICES.txt) for attribution and license locations; both installer folders include the notices and applicable license texts.
 
-**Publication note:** Before making this complete repository public, confirm the license for the original installer/migrator source and the redistribution terms for the included Sovol vendor profiles and assets. This package preserves the existing installer contents for review; it does not grant additional rights to those files.
+This is an independent project and is not affiliated with or endorsed by Sovol or OrcaSlicer.
+
+The complete package is prepared privately on the assumption that the Sovol assets may be redistributed. Actual permission or applicable licensing terms, including any corresponding-source obligations, must be confirmed before public distribution.
 
 [What's changed](CHANGELOG.md)

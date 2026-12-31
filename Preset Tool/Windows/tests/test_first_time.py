@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """First-time Sovol installation: isolated filesystem and controller tests."""
 import json, os, sys, tempfile, unittest
 from pathlib import Path

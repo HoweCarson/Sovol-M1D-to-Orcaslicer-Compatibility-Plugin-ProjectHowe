@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Only legacy filename migration remains in beta; native output names are untouched."""
 import unittest
 import json

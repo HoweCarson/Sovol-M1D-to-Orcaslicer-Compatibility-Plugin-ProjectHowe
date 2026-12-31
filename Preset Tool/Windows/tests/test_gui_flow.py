@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Headless callback smoke test. Does not simulate Tk rendering."""
 import sys
 import tempfile

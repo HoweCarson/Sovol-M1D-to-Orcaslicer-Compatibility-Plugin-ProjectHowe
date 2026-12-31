@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Exploratory nozzle configuration: mocked host, no printer or native slicer."""
 import types
 import unittest

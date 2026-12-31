@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Restricted parser for OrcaSlicer 2.5.4's Windows x64 per-vendor OPC v2.
 Retains every original model/preset's serialized bytes while appending entries.
 Wire layout based on OrcaSlicer v2.5.4 PresetCacheFormat.cpp, Config.hpp,

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Restricted parser for OrcaSlicer 2.5.4's little-endian 64-bit per-vendor OPC v2.
 Originally verified on Windows fixtures; native POSIX acceptance is experimental.
 Retains every original model/preset's serialized bytes while appending entries.

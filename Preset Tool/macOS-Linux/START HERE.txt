@@ -46,3 +46,7 @@ Plugin logs: ~/OrcaSlicer-M1D/logs (unless LOCALAPPDATA is set).
 
 Restore backup from the installer with Orca closed; choose the matching
 transaction. It will refuse to overwrite newer or unexpectedly changed bytes.
+
+LICENSING
+Original Project Howe software: GPL-3.0-only (see LICENSE).
+Bundled third-party components and assets retain their own terms; see THIRD-PARTY-NOTICES.txt and LICENSES/.

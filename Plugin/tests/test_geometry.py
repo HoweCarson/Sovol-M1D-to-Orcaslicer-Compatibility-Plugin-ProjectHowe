@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Mock tests for isolated unsaved geometry transactions."""
 import types
 import unittest

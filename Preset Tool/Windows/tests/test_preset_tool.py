@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Read-only fixture tests; no real Orca installation, no plugin execution, no UAC."""
 import json, os, sys, tempfile, unittest
 from pathlib import Path

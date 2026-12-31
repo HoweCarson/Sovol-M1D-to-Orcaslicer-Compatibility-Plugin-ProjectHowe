@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
 set -eu
 cd "$(dirname "$0")"
 if ! command -v python3 >/dev/null 2>&1; then

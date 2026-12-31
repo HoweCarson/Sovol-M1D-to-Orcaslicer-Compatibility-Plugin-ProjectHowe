@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 import unittest, tempfile, json, sys, os, fcntl, subprocess
 from unittest.mock import patch
 from pathlib import Path

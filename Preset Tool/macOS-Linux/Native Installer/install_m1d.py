@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Experimental M1D native vendor installer; no user preset changes."""
 from __future__ import annotations
 import csv, datetime as dt, hashlib, io, json, os, queue, subprocess, tempfile, threading, time, uuid

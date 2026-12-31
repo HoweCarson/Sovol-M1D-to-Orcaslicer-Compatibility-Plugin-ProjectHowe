@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Local plugin discovery/installation in Orca 2.5.4; never grants permissions.
 Metadata is read as text; the plugin is never imported or executed by this tool.
 """

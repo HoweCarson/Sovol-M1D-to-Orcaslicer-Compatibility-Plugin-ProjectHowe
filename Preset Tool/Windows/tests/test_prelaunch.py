@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Completely fresh Orca data directory (not merely a missing active vendor)."""
 import json, os, shutil, sys, tempfile, unittest
 from pathlib import Path

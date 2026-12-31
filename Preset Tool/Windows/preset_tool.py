@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Project Howe M1D Preset Tool — unified GUI, native installer and migrator.
 Windows / OrcaSlicer 2.5.4 / 2.5.5. No plugin permissions are granted by this program.
 """

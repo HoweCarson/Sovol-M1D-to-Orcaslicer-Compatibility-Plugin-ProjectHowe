@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Dock state machine tests with a mocked Orca API, not native Windows runtime tests."""
 import importlib.util
 from pathlib import Path

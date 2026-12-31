@@ -1,1 +1,1 @@
-GPL-3.0-only applies to the original Project Howe plugin. Third-party printer profiles, assets and UI libraries retain their own terms; verify redistribution rights before public release. Installer source licensing scope remains to be confirmed.
+GPL-3.0-only applies to the original Project Howe plugin and other original Project Howe software in the accompanying Preset Tool. Third-party printer profiles, assets, fonts and UI libraries are not relicensed. See the Preset Tool's LICENSE and THIRD-PARTY-NOTICES.txt for the complete scope and attribution.

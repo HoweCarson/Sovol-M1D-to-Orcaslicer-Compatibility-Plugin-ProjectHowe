@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Recovery from older sessions and explicit reset (mocked host only)."""
 import unittest
 import time

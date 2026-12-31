@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Mock integration of automatic geometry, revision and UI changes."""
 import time
 import unittest

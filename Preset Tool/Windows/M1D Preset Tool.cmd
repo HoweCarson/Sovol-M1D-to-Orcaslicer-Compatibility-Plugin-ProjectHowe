@@ -1,4 +1,6 @@
 @echo off
+REM SPDX-License-Identifier: GPL-3.0-only
+REM Copyright (C) 2026 Project Howe
 setlocal
 cd /d "%~dp0"
 where py >nul 2>nul

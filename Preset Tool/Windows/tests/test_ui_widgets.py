@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """Optional real-widget smoke test with a display; never opens real Orca files."""
 import tempfile, unittest
 from pathlib import Path

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 Project Howe
+
 """In-program setup guide: plain, task-focused directions; no preset writes."""
 # ============================================================
 # PLUGIN PERMISSION INSTRUCTIONS
