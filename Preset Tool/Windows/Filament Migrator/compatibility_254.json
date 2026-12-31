@@ -1,0 +1,4555 @@
+{
+  "target_version": "2.5.4.0",
+  "allowed": [
+    "activate_air_filtration",
+    "activate_air_filtration_during_print",
+    "activate_air_filtration_on_completion",
+    "activate_chamber_temp_control",
+    "adaptive_pressure_advance",
+    "adaptive_pressure_advance_bridges",
+    "adaptive_pressure_advance_model",
+    "adaptive_pressure_advance_overhangs",
+    "additional_cooling_fan_speed",
+    "additional_fan_full_speed_layer",
+    "chamber_minimal_temperature",
+    "chamber_temperature",
+    "close_additional_fan_first_x_layers",
+    "close_fan_the_first_x_layers",
+    "compatible_printers",
+    "compatible_printers_condition",
+    "compatible_prints",
+    "compatible_prints_condition",
+    "complete_print_exhaust_fan_speed",
+    "cool_plate_temp",
+    "cool_plate_temp_initial_layer",
+    "default_filament_colour",
+    "dont_slow_down_outer_wall",
+    "during_print_exhaust_fan_speed",
+    "enable_overhang_bridge_fan",
+    "enable_pressure_advance",
+    "eng_plate_temp",
+    "eng_plate_temp_initial_layer",
+    "fan_cooling_layer_time",
+    "fan_max_speed",
+    "fan_min_speed",
+    "filament_adaptive_volumetric_speed",
+    "filament_adhesiveness_category",
+    "filament_change_extrusion_role_gcode",
+    "filament_change_length",
+    "filament_change_length_nc",
+    "filament_cooling_before_tower",
+    "filament_cooling_final_speed",
+    "filament_cooling_initial_speed",
+    "filament_cooling_moves",
+    "filament_cost",
+    "filament_density",
+    "filament_deretraction_speed",
+    "filament_dev_ams_drying_ams_limitations",
+    "filament_dev_ams_drying_heat_distortion_temperature",
+    "filament_dev_ams_drying_temperature",
+    "filament_dev_ams_drying_time",
+    "filament_dev_chamber_drying_bed_temperature",
+    "filament_dev_chamber_drying_time",
+    "filament_dev_drying_cooling_temperature",
+    "filament_dev_drying_softening_temperature",
+    "filament_diameter",
+    "filament_end_gcode",
+    "filament_extruder_compatibility",
+    "filament_extruder_variant",
+    "filament_flow_ratio",
+    "filament_flush_temp",
+    "filament_flush_temp_fast",
+    "filament_flush_volumetric_speed",
+    "filament_ironing_flow",
+    "filament_ironing_inset",
+    "filament_ironing_spacing",
+    "filament_ironing_speed",
+    "filament_is_support",
+    "filament_loading_speed",
+    "filament_loading_speed_start",
+    "filament_long_retractions_when_cut",
+    "filament_max_volumetric_speed",
+    "filament_minimal_purge_on_wipe_tower",
+    "filament_multitool_ramming",
+    "filament_multitool_ramming_flow",
+    "filament_multitool_ramming_volume",
+    "filament_notes",
+    "filament_plugin_config_overrides",
+    "filament_pre_cooling_temperature",
+    "filament_pre_cooling_temperature_nc",
+    "filament_preheat_temperature_delta",
+    "filament_prime_volume",
+    "filament_prime_volume_nc",
+    "filament_printable",
+    "filament_ramming_parameters",
+    "filament_ramming_travel_time",
+    "filament_ramming_travel_time_nc",
+    "filament_ramming_volumetric_speed",
+    "filament_ramming_volumetric_speed_nc",
+    "filament_retract_after_wipe",
+    "filament_retract_before_wipe",
+    "filament_retract_length_nc",
+    "filament_retract_length_toolchange",
+    "filament_retract_lift_above",
+    "filament_retract_lift_below",
+    "filament_retract_lift_enforce",
+    "filament_retract_restart_extra",
+    "filament_retract_restart_extra_toolchange",
+    "filament_retract_when_changing_layer",
+    "filament_retraction_distances_when_cut",
+    "filament_retraction_length",
+    "filament_retraction_minimum_travel",
+    "filament_retraction_speed",
+    "filament_settings_id",
+    "filament_shrink",
+    "filament_shrinkage_compensation_z",
+    "filament_soluble",
+    "filament_stamping_distance",
+    "filament_stamping_loading_speed",
+    "filament_start_gcode",
+    "filament_toolchange_delay",
+    "filament_tower_interface_pre_extrusion_dist",
+    "filament_tower_interface_pre_extrusion_length",
+    "filament_tower_interface_print_temp",
+    "filament_tower_interface_purge_volume",
+    "filament_tower_ironing_area",
+    "filament_type",
+    "filament_unloading_speed",
+    "filament_unloading_speed_start",
+    "filament_vendor",
+    "filament_wipe",
+    "filament_wipe_distance",
+    "filament_z_hop",
+    "filament_z_hop_types",
+    "first_x_layer_fan_speed",
+    "full_fan_speed_layer",
+    "hot_plate_temp",
+    "hot_plate_temp_initial_layer",
+    "idle_temperature",
+    "inherits",
+    "initial_layer_fan_speed",
+    "internal_bridge_fan_speed",
+    "ironing_fan_speed",
+    "long_retractions_when_ec",
+    "nozzle_temperature",
+    "nozzle_temperature_initial_layer",
+    "nozzle_temperature_range_high",
+    "nozzle_temperature_range_low",
+    "overhang_fan_speed",
+    "overhang_fan_threshold",
+    "pellet_flow_coefficient",
+    "pressure_advance",
+    "reduce_fan_stop_start_freq",
+    "required_nozzle_HRC",
+    "retraction_distances_when_ec",
+    "slow_down_for_layer_cooling",
+    "slow_down_layer_time",
+    "slow_down_min_speed",
+    "supertack_plate_temp",
+    "supertack_plate_temp_initial_layer",
+    "support_material_interface_fan_speed",
+    "temperature_vitrification",
+    "textured_cool_plate_temp",
+    "textured_cool_plate_temp_initial_layer",
+    "textured_plate_temp",
+    "textured_plate_temp_initial_layer",
+    "volumetric_speed_coefficients"
+  ],
+  "vector": [
+    "activate_air_filtration",
+    "activate_air_filtration_during_print",
+    "activate_air_filtration_on_completion",
+    "activate_chamber_temp_control",
+    "adaptive_pressure_advance",
+    "adaptive_pressure_advance_bridges",
+    "adaptive_pressure_advance_model",
+    "adaptive_pressure_advance_overhangs",
+    "additional_cooling_fan_speed",
+    "additional_fan_full_speed_layer",
+    "chamber_minimal_temperature",
+    "chamber_temperature",
+    "close_additional_fan_first_x_layers",
+    "close_fan_the_first_x_layers",
+    "compatible_printers",
+    "compatible_prints",
+    "complete_print_exhaust_fan_speed",
+    "cool_plate_temp",
+    "cool_plate_temp_initial_layer",
+    "default_filament_colour",
+    "dont_slow_down_outer_wall",
+    "during_print_exhaust_fan_speed",
+    "enable_overhang_bridge_fan",
+    "enable_pressure_advance",
+    "eng_plate_temp",
+    "eng_plate_temp_initial_layer",
+    "fan_cooling_layer_time",
+    "fan_max_speed",
+    "fan_min_speed",
+    "filament_adaptive_volumetric_speed",
+    "filament_adhesiveness_category",
+    "filament_change_extrusion_role_gcode",
+    "filament_change_length",
+    "filament_change_length_nc",
+    "filament_cooling_before_tower",
+    "filament_cooling_final_speed",
+    "filament_cooling_initial_speed",
+    "filament_cooling_moves",
+    "filament_cost",
+    "filament_density",
+    "filament_deretraction_speed",
+    "filament_dev_ams_drying_ams_limitations",
+    "filament_dev_ams_drying_heat_distortion_temperature",
+    "filament_dev_ams_drying_temperature",
+    "filament_dev_ams_drying_time",
+    "filament_dev_chamber_drying_bed_temperature",
+    "filament_dev_chamber_drying_time",
+    "filament_dev_drying_cooling_temperature",
+    "filament_dev_drying_softening_temperature",
+    "filament_diameter",
+    "filament_end_gcode",
+    "filament_extruder_compatibility",
+    "filament_extruder_variant",
+    "filament_flow_ratio",
+    "filament_flush_temp",
+    "filament_flush_temp_fast",
+    "filament_flush_volumetric_speed",
+    "filament_ironing_flow",
+    "filament_ironing_inset",
+    "filament_ironing_spacing",
+    "filament_ironing_speed",
+    "filament_is_support",
+    "filament_loading_speed",
+    "filament_loading_speed_start",
+    "filament_long_retractions_when_cut",
+    "filament_max_volumetric_speed",
+    "filament_minimal_purge_on_wipe_tower",
+    "filament_multitool_ramming",
+    "filament_multitool_ramming_flow",
+    "filament_multitool_ramming_volume",
+    "filament_notes",
+    "filament_plugin_config_overrides",
+    "filament_pre_cooling_temperature",
+    "filament_pre_cooling_temperature_nc",
+    "filament_preheat_temperature_delta",
+    "filament_prime_volume",
+    "filament_prime_volume_nc",
+    "filament_printable",
+    "filament_ramming_parameters",
+    "filament_ramming_travel_time",
+    "filament_ramming_travel_time_nc",
+    "filament_ramming_volumetric_speed",
+    "filament_ramming_volumetric_speed_nc",
+    "filament_retract_after_wipe",
+    "filament_retract_before_wipe",
+    "filament_retract_length_nc",
+    "filament_retract_length_toolchange",
+    "filament_retract_lift_above",
+    "filament_retract_lift_below",
+    "filament_retract_lift_enforce",
+    "filament_retract_restart_extra",
+    "filament_retract_restart_extra_toolchange",
+    "filament_retract_when_changing_layer",
+    "filament_retraction_distances_when_cut",
+    "filament_retraction_length",
+    "filament_retraction_minimum_travel",
+    "filament_retraction_speed",
+    "filament_settings_id",
+    "filament_shrink",
+    "filament_shrinkage_compensation_z",
+    "filament_soluble",
+    "filament_stamping_distance",
+    "filament_stamping_loading_speed",
+    "filament_start_gcode",
+    "filament_toolchange_delay",
+    "filament_tower_interface_pre_extrusion_dist",
+    "filament_tower_interface_pre_extrusion_length",
+    "filament_tower_interface_print_temp",
+    "filament_tower_interface_purge_volume",
+    "filament_tower_ironing_area",
+    "filament_type",
+    "filament_unloading_speed",
+    "filament_unloading_speed_start",
+    "filament_vendor",
+    "filament_wipe",
+    "filament_wipe_distance",
+    "filament_z_hop",
+    "filament_z_hop_types",
+    "first_x_layer_fan_speed",
+    "full_fan_speed_layer",
+    "hot_plate_temp",
+    "hot_plate_temp_initial_layer",
+    "idle_temperature",
+    "initial_layer_fan_speed",
+    "internal_bridge_fan_speed",
+    "ironing_fan_speed",
+    "long_retractions_when_ec",
+    "nozzle_temperature",
+    "nozzle_temperature_initial_layer",
+    "nozzle_temperature_range_high",
+    "nozzle_temperature_range_low",
+    "overhang_fan_speed",
+    "overhang_fan_threshold",
+    "pellet_flow_coefficient",
+    "pressure_advance",
+    "reduce_fan_stop_start_freq",
+    "required_nozzle_HRC",
+    "retraction_distances_when_ec",
+    "slow_down_for_layer_cooling",
+    "slow_down_layer_time",
+    "slow_down_min_speed",
+    "supertack_plate_temp",
+    "supertack_plate_temp_initial_layer",
+    "support_material_interface_fan_speed",
+    "temperature_vitrification",
+    "textured_cool_plate_temp",
+    "textured_cool_plate_temp_initial_layer",
+    "textured_plate_temp",
+    "textured_plate_temp_initial_layer",
+    "volumetric_speed_coefficients"
+  ],
+  "variant": [
+    "activate_air_filtration",
+    "activate_air_filtration_during_print",
+    "activate_air_filtration_on_completion",
+    "adaptive_pressure_advance",
+    "adaptive_pressure_advance_bridges",
+    "adaptive_pressure_advance_model",
+    "adaptive_pressure_advance_overhangs",
+    "additional_cooling_fan_speed",
+    "complete_print_exhaust_fan_speed",
+    "during_print_exhaust_fan_speed",
+    "enable_pressure_advance",
+    "fan_max_speed",
+    "fan_min_speed",
+    "filament_adaptive_volumetric_speed",
+    "filament_cooling_before_tower",
+    "filament_deretraction_speed",
+    "filament_extruder_variant",
+    "filament_flow_ratio",
+    "filament_flush_temp",
+    "filament_flush_volumetric_speed",
+    "filament_ironing_flow",
+    "filament_ironing_inset",
+    "filament_ironing_spacing",
+    "filament_ironing_speed",
+    "filament_long_retractions_when_cut",
+    "filament_max_volumetric_speed",
+    "filament_minimal_purge_on_wipe_tower",
+    "filament_multitool_ramming",
+    "filament_multitool_ramming_flow",
+    "filament_multitool_ramming_volume",
+    "filament_pre_cooling_temperature",
+    "filament_pre_cooling_temperature_nc",
+    "filament_preheat_temperature_delta",
+    "filament_ramming_travel_time",
+    "filament_ramming_travel_time_nc",
+    "filament_ramming_volumetric_speed",
+    "filament_ramming_volumetric_speed_nc",
+    "filament_retract_after_wipe",
+    "filament_retract_before_wipe",
+    "filament_retract_length_nc",
+    "filament_retract_length_toolchange",
+    "filament_retract_lift_above",
+    "filament_retract_lift_below",
+    "filament_retract_lift_enforce",
+    "filament_retract_restart_extra",
+    "filament_retract_restart_extra_toolchange",
+    "filament_retract_when_changing_layer",
+    "filament_retraction_distances_when_cut",
+    "filament_retraction_length",
+    "filament_retraction_minimum_travel",
+    "filament_retraction_speed",
+    "filament_wipe",
+    "filament_wipe_distance",
+    "filament_z_hop",
+    "filament_z_hop_types",
+    "long_retractions_when_ec",
+    "nozzle_temperature",
+    "nozzle_temperature_initial_layer",
+    "nozzle_temperature_range_high",
+    "nozzle_temperature_range_low",
+    "pressure_advance",
+    "retraction_distances_when_ec",
+    "volumetric_speed_coefficients"
+  ],
+  "reference_bases": {
+    "Generic ABS @System": {
+      "type": "filament",
+      "name": "Generic ABS @System",
+      "renamed_from": "My Generic ABS",
+      "inherits": "fdm_filament_abs",
+      "from": "system",
+      "setting_id": "W0LP8Ah5MHMzogvV",
+      "filament_id": "OFY9muEs",
+      "instantiation": "true",
+      "compatible_printers": [],
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_max_volumetric_speed": [
+        "12",
+        "20",
+        "25",
+        "12",
+        "18",
+        "18"
+      ]
+    },
+    "Generic ASA @System": {
+      "type": "filament",
+      "name": "Generic ASA @System",
+      "renamed_from": "My Generic ASA",
+      "inherits": "fdm_filament_asa",
+      "from": "system",
+      "setting_id": "bcsNcj4DzLb4K5zN",
+      "filament_id": "OFLPAxz3",
+      "instantiation": "true",
+      "compatible_printers": [],
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_max_volumetric_speed": [
+        "12",
+        "20",
+        "25",
+        "12",
+        "20",
+        "20"
+      ]
+    },
+    "Generic PA @System": {
+      "type": "filament",
+      "name": "Generic PA @System",
+      "renamed_from": "My Generic PA",
+      "inherits": "fdm_filament_pa",
+      "from": "system",
+      "setting_id": "9DoeedUBMRPSCyu2",
+      "filament_id": "OFg8ndtj",
+      "instantiation": "true",
+      "compatible_printers": [],
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_max_volumetric_speed": [
+        "8",
+        "12",
+        "12",
+        "8",
+        "12",
+        "12"
+      ]
+    },
+    "Generic PA-CF @System": {
+      "type": "filament",
+      "name": "Generic PA-CF @System",
+      "renamed_from": "My Generic PA-CF",
+      "inherits": "fdm_filament_pa",
+      "from": "system",
+      "setting_id": "rchW8WI6gcXuAE0V",
+      "filament_id": "OFQLcbps",
+      "instantiation": "true",
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_type": [
+        "PA-CF"
+      ],
+      "filament_multitool_ramming_flow": [
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "8"
+      ],
+      "compatible_printers": []
+    },
+    "Generic PC @System": {
+      "type": "filament",
+      "name": "Generic PC @System",
+      "renamed_from": "My Generic PC",
+      "inherits": "fdm_filament_pc",
+      "from": "system",
+      "setting_id": "LNjv9LwZnbu7ZASC",
+      "filament_id": "OFLakOUI",
+      "instantiation": "true",
+      "compatible_printers": [],
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_max_volumetric_speed": [
+        "12",
+        "20",
+        "30",
+        "12",
+        "20",
+        "20"
+      ]
+    },
+    "Generic PETG @System": {
+      "type": "filament",
+      "name": "Generic PETG @System",
+      "renamed_from": "My Generic PETG",
+      "inherits": "fdm_filament_pet",
+      "from": "system",
+      "setting_id": "YiQZfhL6hH0giSHL",
+      "filament_id": "OFYPdQJh",
+      "instantiation": "true",
+      "compatible_printers": [],
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_max_volumetric_speed": [
+        "10",
+        "18",
+        "21",
+        "10",
+        "15",
+        "15"
+      ]
+    },
+    "Generic PLA @System": {
+      "type": "filament",
+      "name": "Generic PLA @System",
+      "renamed_from": "My Generic PLA",
+      "inherits": "fdm_filament_pla",
+      "from": "system",
+      "setting_id": "RcBNzytWgwRrwXXz",
+      "filament_id": "OFDSrzZ8",
+      "instantiation": "true",
+      "compatible_printers": [],
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_max_volumetric_speed": [
+        "12",
+        "21",
+        "40",
+        "12",
+        "21",
+        "30"
+      ]
+    },
+    "Generic PLA-CF @System": {
+      "type": "filament",
+      "name": "Generic PLA-CF @System",
+      "renamed_from": "My Generic PLA-CF",
+      "inherits": "fdm_filament_pla",
+      "from": "system",
+      "setting_id": "l2LkEql1SVH0iRqY",
+      "filament_id": "OFWbdGsC",
+      "instantiation": "true",
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_flow_ratio": [
+        "0.95",
+        "0.95",
+        "0.95",
+        "0.95",
+        "0.95",
+        "0.95"
+      ],
+      "filament_type": [
+        "PLA-CF"
+      ],
+      "compatible_printers": [],
+      "filament_max_volumetric_speed": [
+        "12",
+        "18",
+        "18",
+        "12",
+        "18",
+        "18"
+      ]
+    },
+    "Generic PVA @System": {
+      "type": "filament",
+      "name": "Generic PVA @System",
+      "renamed_from": "My Generic PVA",
+      "inherits": "fdm_filament_pva",
+      "from": "system",
+      "setting_id": "1dlLnJKh1HzQCZVJ",
+      "filament_id": "OFDvXujf",
+      "instantiation": "true",
+      "compatible_printers": [],
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ],
+      "filament_max_volumetric_speed": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    "Generic TPU @System": {
+      "type": "filament",
+      "name": "Generic TPU @System",
+      "renamed_from": "My Generic TPU",
+      "inherits": "fdm_filament_tpu",
+      "from": "system",
+      "setting_id": "D6O8IcmSe8WGqOvb",
+      "filament_id": "OFgbpcy9",
+      "instantiation": "true",
+      "compatible_printers": [],
+      "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow",
+        "Direct Drive Extra High Flow",
+        "Bowden Standard",
+        "Bowden High Flow",
+        "Bowden Extra High Flow"
+      ]
+    },
+    "fdm_filament_abs": {
+      "type": "filament",
+      "name": "fdm_filament_abs",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "activate_air_filtration": [
+        "0"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "cool_plate_temp": [
+        "0"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "0"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "105"
+      ],
+      "fan_cooling_layer_time": [
+        "30"
+      ],
+      "fan_max_speed": [
+        "80"
+      ],
+      "fan_min_speed": [
+        "10"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.04"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "15"
+      ],
+      "filament_multitool_ramming_volume": [
+        "10"
+      ],
+      "filament_type": [
+        "ABS"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "105"
+      ],
+      "nozzle_temperature": [
+        "260"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "260"
+      ],
+      "nozzle_temperature_range_high": [
+        "280"
+      ],
+      "nozzle_temperature_range_low": [
+        "240"
+      ],
+      "overhang_fan_speed": [
+        "80"
+      ],
+      "overhang_fan_threshold": [
+        "25%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "slow_down_layer_time": [
+        "3"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "105"
+      ],
+      "filament_flow_ratio": [
+        "0.926"
+      ],
+      "temperature_vitrification": [
+        "110"
+      ]
+    },
+    "fdm_filament_asa": {
+      "type": "filament",
+      "name": "fdm_filament_asa",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "activate_air_filtration": [
+        "0"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "cool_plate_temp": [
+        "0"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "0"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "105"
+      ],
+      "fan_cooling_layer_time": [
+        "35"
+      ],
+      "fan_max_speed": [
+        "80"
+      ],
+      "fan_min_speed": [
+        "10"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.04"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "12"
+      ],
+      "filament_multitool_ramming_volume": [
+        "10"
+      ],
+      "filament_type": [
+        "ASA"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "105"
+      ],
+      "nozzle_temperature": [
+        "260"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "260"
+      ],
+      "nozzle_temperature_range_high": [
+        "280"
+      ],
+      "nozzle_temperature_range_low": [
+        "240"
+      ],
+      "overhang_fan_speed": [
+        "80"
+      ],
+      "overhang_fan_threshold": [
+        "25%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "slow_down_layer_time": [
+        "3"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "105"
+      ],
+      "filament_flow_ratio": [
+        "0.926"
+      ],
+      "temperature_vitrification": [
+        "110"
+      ]
+    },
+    "fdm_filament_bvoh": {
+      "type": "filament",
+      "name": "fdm_filament_bvoh",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "additional_cooling_fan_speed": [
+        "70"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "cool_plate_temp": [
+        "40"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "40"
+      ],
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "filament_cost": [
+        "69.99"
+      ],
+      "filament_density": [
+        "1.13"
+      ],
+      "filament_is_support": [
+        "1"
+      ],
+      "filament_max_volumetric_speed": [
+        "8"
+      ],
+      "filament_multitool_ramming": [
+        "0"
+      ],
+      "filament_multitool_ramming_flow": [
+        "6"
+      ],
+      "filament_multitool_ramming_volume": [
+        "0.1"
+      ],
+      "filament_type": [
+        "BVOH"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "nozzle_temperature": [
+        "220"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "220"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "45"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ]
+    },
+    "fdm_filament_common": {
+      "type": "filament",
+      "name": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "activate_air_filtration": [
+        "0"
+      ],
+      "chamber_temperatures": [
+        "0"
+      ],
+      "close_fan_the_first_x_layers": [
+        "3"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "cool_plate_temp": [
+        "60"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "eng_plate_temp": [
+        "60"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "60"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "35"
+      ],
+      "filament_cost": [
+        "0"
+      ],
+      "filament_density": [
+        "0"
+      ],
+      "filament_deretraction_speed": [
+        "nil"
+      ],
+      "filament_diameter": [
+        "1.75"
+      ],
+      "filament_flow_ratio": [
+        "1"
+      ],
+      "filament_is_support": [
+        "0"
+      ],
+      "filament_long_retractions_when_cut": [
+        "nil"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_minimal_purge_on_wipe_tower": [
+        "15"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_volume": [
+        "5"
+      ],
+      "filament_retract_before_wipe": [
+        "nil"
+      ],
+      "filament_retract_restart_extra": [
+        "nil"
+      ],
+      "filament_retract_when_changing_layer": [
+        "nil"
+      ],
+      "filament_retraction_distances_when_cut": [
+        "nil"
+      ],
+      "filament_retraction_length": [
+        "nil"
+      ],
+      "filament_retraction_minimum_travel": [
+        "nil"
+      ],
+      "filament_retraction_speed": [
+        "nil"
+      ],
+      "filament_settings_id": [
+        ""
+      ],
+      "filament_soluble": [
+        "0"
+      ],
+      "filament_type": [
+        "PLA"
+      ],
+      "filament_vendor": [
+        "Generic"
+      ],
+      "filament_wipe": [
+        "nil"
+      ],
+      "filament_wipe_distance": [
+        "nil"
+      ],
+      "filament_z_hop": [
+        "nil"
+      ],
+      "filament_z_hop_types": [
+        "nil"
+      ],
+      "full_fan_speed_layer": [
+        "0"
+      ],
+      "filament_scarf_seam_type": [
+        "none"
+      ],
+      "filament_scarf_height": [
+        "10%"
+      ],
+      "filament_scarf_gap": [
+        "0%"
+      ],
+      "filament_scarf_length": [
+        "10"
+      ],
+      "filament_shrink": [
+        "100%"
+      ],
+      "hot_plate_temp": [
+        "60"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "60"
+      ],
+      "nozzle_temperature": [
+        "200"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "200"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "95%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "0"
+      ],
+      "required_nozzle_HRC": [
+        "3"
+      ],
+      "supertack_plate_temp": [
+        "45"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "45"
+      ],
+      "slow_down_for_layer_cooling": [
+        "1"
+      ],
+      "slow_down_layer_time": [
+        "8"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "100"
+      ],
+      "textured_plate_temp": [
+        "60"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "60"
+      ],
+      "filament_start_gcode": [
+        "; Filament gcode\n"
+      ],
+      "filament_end_gcode": [
+        "; filament end gcode\n"
+      ],
+      "compatible_printers": []
+    },
+    "fdm_filament_cope": {
+      "type": "filament",
+      "name": "fdm_filament_cope",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "filament_type": [
+        "CoPE"
+      ],
+      "additional_cooling_fan_speed": [
+        "70"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "cool_plate_temp": [
+        "35"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "35"
+      ],
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.29"
+      ],
+      "filament_max_volumetric_speed": [
+        "16"
+      ],
+      "filament_multitool_ramming_flow": [
+        "16"
+      ],
+      "filament_scarf_seam_type": [
+        "none"
+      ],
+      "filament_scarf_gap": [
+        "15%"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "nozzle_temperature": [
+        "220"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "220"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "slow_down_layer_time": [
+        "4"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "45"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ]
+    },
+    "fdm_filament_eva": {
+      "type": "filament",
+      "name": "fdm_filament_eva",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "filament_type": [
+        "EVA"
+      ],
+      "filament_multitool_ramming_flow": [
+        "12"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ]
+    },
+    "fdm_filament_hips": {
+      "type": "filament",
+      "name": "fdm_filament_hips",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "cool_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp": [
+        "90"
+      ],
+      "hot_plate_temp": [
+        "90"
+      ],
+      "textured_plate_temp": [
+        "90"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "90"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "90"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "90"
+      ],
+      "fan_cooling_layer_time": [
+        "10"
+      ],
+      "filament_max_volumetric_speed": [
+        "8"
+      ],
+      "filament_multitool_ramming_flow": [
+        "8"
+      ],
+      "filament_type": [
+        "HIPS"
+      ],
+      "filament_density": [
+        "1.06"
+      ],
+      "filament_cost": [
+        "22.99"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "240"
+      ],
+      "fan_max_speed": [
+        "60"
+      ],
+      "fan_min_speed": [
+        "0"
+      ],
+      "overhang_fan_threshold": [
+        "25%"
+      ],
+      "overhang_fan_speed": [
+        "80"
+      ],
+      "nozzle_temperature": [
+        "240"
+      ],
+      "nozzle_temperature_range_low": [
+        "220"
+      ],
+      "nozzle_temperature_range_high": [
+        "270"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "additional_cooling_fan_speed": [
+        "0"
+      ]
+    },
+    "fdm_filament_pa": {
+      "type": "filament",
+      "name": "fdm_filament_pa",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "activate_air_filtration": [
+        "0"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "cool_plate_temp": [
+        "0"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "0"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "4"
+      ],
+      "fan_max_speed": [
+        "60"
+      ],
+      "fan_min_speed": [
+        "0"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.04"
+      ],
+      "filament_max_volumetric_speed": [
+        "8"
+      ],
+      "filament_multitool_ramming_flow": [
+        "12"
+      ],
+      "filament_type": [
+        "PA"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "100"
+      ],
+      "nozzle_temperature": [
+        "280"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "280"
+      ],
+      "nozzle_temperature_range_high": [
+        "300"
+      ],
+      "nozzle_temperature_range_low": [
+        "260"
+      ],
+      "overhang_fan_speed": [
+        "30"
+      ],
+      "required_nozzle_HRC": [
+        "40"
+      ],
+      "slow_down_layer_time": [
+        "2"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "108"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "100"
+      ]
+    },
+    "fdm_filament_paht": {
+      "type": "filament",
+      "name": "fdm_filament_paht",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "12"
+      ],
+      "filament_type": [
+        "PAHT"
+      ],
+      "filament_density": [
+        "1.24"
+      ],
+      "filament_cost": [
+        "0"
+      ],
+      "cool_plate_temp": [
+        "35"
+      ],
+      "eng_plate_temp": [
+        "0"
+      ],
+      "textured_plate_temp": [
+        "60"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "35"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "60"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "220"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "nozzle_temperature": [
+        "220"
+      ],
+      "temperature_vitrification": [
+        "45"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "slow_down_min_speed": [
+        "20"
+      ],
+      "additional_cooling_fan_speed": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "80"
+      ],
+      "fan_min_speed": [
+        "50"
+      ],
+      "hot_plate_temp": [
+        "60"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "60"
+      ],
+      "slow_down_layer_time": [
+        "8"
+      ],
+      "filament_start_gcode": [
+        "; Filament start gcode\n"
+      ],
+      "filament_end_gcode": [
+        "; filament end gcode \n"
+      ],
+      "filament_vendor": [
+        "Generic"
+      ]
+    },
+    "fdm_filament_pc": {
+      "type": "filament",
+      "name": "fdm_filament_pc",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "cool_plate_temp": [
+        "0"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "0"
+      ],
+      "eng_plate_temp": [
+        "110"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "110"
+      ],
+      "fan_cooling_layer_time": [
+        "30"
+      ],
+      "fan_max_speed": [
+        "60"
+      ],
+      "fan_min_speed": [
+        "10"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.04"
+      ],
+      "filament_type": [
+        "PC"
+      ],
+      "hot_plate_temp": [
+        "110"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "110"
+      ],
+      "nozzle_temperature": [
+        "280"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "270"
+      ],
+      "nozzle_temperature_range_high": [
+        "290"
+      ],
+      "nozzle_temperature_range_low": [
+        "260"
+      ],
+      "overhang_fan_speed": [
+        "60"
+      ],
+      "overhang_fan_threshold": [
+        "25%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "slow_down_layer_time": [
+        "2"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "120"
+      ],
+      "textured_plate_temp": [
+        "110"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "110"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "16"
+      ],
+      "filament_flow_ratio": [
+        "0.94"
+      ]
+    },
+    "fdm_filament_pctg": {
+      "type": "filament",
+      "name": "fdm_filament_pctg",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "20"
+      ],
+      "fan_min_speed": [
+        "20"
+      ],
+      "filament_cost": [
+        "30"
+      ],
+      "filament_density": [
+        "1.27"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "10"
+      ],
+      "filament_type": [
+        "PCTG"
+      ],
+      "hot_plate_temp": [
+        "80"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "80"
+      ],
+      "nozzle_temperature": [
+        "255"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "255"
+      ],
+      "nozzle_temperature_range_high": [
+        "260"
+      ],
+      "nozzle_temperature_range_low": [
+        "220"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "temperature_vitrification": [
+        "70"
+      ],
+      "textured_plate_temp": [
+        "80"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "80"
+      ]
+    },
+    "fdm_filament_pe": {
+      "type": "filament",
+      "name": "fdm_filament_pe",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "additional_cooling_fan_speed": [
+        "70"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "cool_plate_temp": [
+        "35"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "35"
+      ],
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.24"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "12"
+      ],
+      "filament_type": [
+        "PE"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "nozzle_temperature": [
+        "220"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "220"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "slow_down_layer_time": [
+        "4"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "45"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ]
+    },
+    "fdm_filament_pet": {
+      "type": "filament",
+      "name": "fdm_filament_pet",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "20"
+      ],
+      "fan_min_speed": [
+        "20"
+      ],
+      "filament_cost": [
+        "30"
+      ],
+      "filament_density": [
+        "1.27"
+      ],
+      "filament_max_volumetric_speed": [
+        "10"
+      ],
+      "filament_multitool_ramming_flow": [
+        "15"
+      ],
+      "filament_type": [
+        "PETG"
+      ],
+      "hot_plate_temp": [
+        "80"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "80"
+      ],
+      "nozzle_temperature": [
+        "255"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "255"
+      ],
+      "nozzle_temperature_range_high": [
+        "260"
+      ],
+      "nozzle_temperature_range_low": [
+        "220"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "supertack_plate_temp": [
+        "70"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "70"
+      ],
+      "temperature_vitrification": [
+        "70"
+      ],
+      "textured_plate_temp": [
+        "80"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "80"
+      ]
+    },
+    "fdm_filament_pha": {
+      "type": "filament",
+      "name": "fdm_filament_pha",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "additional_cooling_fan_speed": [
+        "70"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "cool_plate_temp": [
+        "35"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "35"
+      ],
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "filament_cost": [
+        "27.99"
+      ],
+      "filament_density": [
+        "1.24"
+      ],
+      "filament_max_volumetric_speed": [
+        "6"
+      ],
+      "filament_multitool_ramming_flow": [
+        "6"
+      ],
+      "filament_type": [
+        "PHA"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "nozzle_temperature": [
+        "220"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "220"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "slow_down_layer_time": [
+        "4"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "120"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ]
+    },
+    "fdm_filament_pla": {
+      "type": "filament",
+      "name": "fdm_filament_pla",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "additional_cooling_fan_speed": [
+        "70"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "cool_plate_temp": [
+        "35"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "35"
+      ],
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.24"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "20"
+      ],
+      "filament_scarf_seam_type": [
+        "none"
+      ],
+      "filament_scarf_gap": [
+        "15%"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "nozzle_temperature": [
+        "220"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "220"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "slow_down_layer_time": [
+        "4"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "45"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ]
+    },
+    "fdm_filament_pla_silk": {
+      "type": "filament",
+      "name": "fdm_filament_pla_silk",
+      "inherits": "fdm_filament_pla",
+      "from": "system",
+      "instantiation": "false",
+      "description": "To make the prints get higher gloss, please dry the filament before use, and set the outer wall speed to be 40 to 60 mm/s when slicing.",
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "filament_multitool_ramming_flow": [
+        "10"
+      ],
+      "slow_down_layer_time": [
+        "8"
+      ]
+    },
+    "fdm_filament_pp": {
+      "type": "filament",
+      "name": "fdm_filament_pp",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "additional_cooling_fan_speed": [
+        "70"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "cool_plate_temp": [
+        "35"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "35"
+      ],
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "filament_cost": [
+        "34.99"
+      ],
+      "filament_density": [
+        "0.93"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "12"
+      ],
+      "filament_type": [
+        "PP"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "nozzle_temperature": [
+        "235"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "235"
+      ],
+      "nozzle_temperature_range_high": [
+        "250"
+      ],
+      "nozzle_temperature_range_low": [
+        "220"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "slow_down_layer_time": [
+        "4"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "110"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ]
+    },
+    "fdm_filament_ppa": {
+      "type": "filament",
+      "name": "fdm_filament_ppa",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "activate_air_filtration": [
+        "0"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "cool_plate_temp": [
+        "0"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "0"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "5"
+      ],
+      "fan_max_speed": [
+        "30"
+      ],
+      "fan_min_speed": [
+        "10"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.17"
+      ],
+      "filament_flow_ratio": [
+        "0.96"
+      ],
+      "filament_max_volumetric_speed": [
+        "8"
+      ],
+      "filament_multitool_ramming_flow": [
+        "8"
+      ],
+      "filament_type": [
+        "PPA-CF"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "100"
+      ],
+      "nozzle_temperature": [
+        "290"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "290"
+      ],
+      "nozzle_temperature_range_high": [
+        "320"
+      ],
+      "nozzle_temperature_range_low": [
+        "280"
+      ],
+      "overhang_fan_speed": [
+        "40"
+      ],
+      "overhang_fan_threshold": [
+        "0%"
+      ],
+      "required_nozzle_HRC": [
+        "40"
+      ],
+      "slow_down_layer_time": [
+        "2"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "210"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "100"
+      ]
+    },
+    "fdm_filament_pps": {
+      "type": "filament",
+      "name": "fdm_filament_pps",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "chamber_temperatures": [
+        "60"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "cool_plate_temp": [
+        "0"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "0"
+      ],
+      "eng_plate_temp": [
+        "110"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "110"
+      ],
+      "fan_cooling_layer_time": [
+        "5"
+      ],
+      "fan_max_speed": [
+        "50"
+      ],
+      "fan_min_speed": [
+        "0"
+      ],
+      "filament_density": [
+        "1.36"
+      ],
+      "filament_flow_ratio": [
+        "0.96"
+      ],
+      "filament_max_volumetric_speed": [
+        "4"
+      ],
+      "filament_multitool_ramming_flow": [
+        "4"
+      ],
+      "filament_type": [
+        "PPS"
+      ],
+      "hot_plate_temp": [
+        "110"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "110"
+      ],
+      "nozzle_temperature": [
+        "320"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "320"
+      ],
+      "nozzle_temperature_range_high": [
+        "340"
+      ],
+      "nozzle_temperature_range_low": [
+        "300"
+      ],
+      "overhang_fan_speed": [
+        "30"
+      ],
+      "overhang_fan_threshold": [
+        "0%"
+      ],
+      "slow_down_layer_time": [
+        "2"
+      ],
+      "temperature_vitrification": [
+        "125"
+      ],
+      "textured_plate_temp": [
+        "110"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "110"
+      ]
+    },
+    "fdm_filament_pva": {
+      "type": "filament",
+      "name": "fdm_filament_pva",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "additional_cooling_fan_speed": [
+        "70"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "cool_plate_temp": [
+        "45"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "45"
+      ],
+      "eng_plate_temp": [
+        "0"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "0"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.24"
+      ],
+      "filament_is_support": [
+        "1"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming": [
+        "0"
+      ],
+      "filament_multitool_ramming_flow": [
+        "6"
+      ],
+      "filament_multitool_ramming_volume": [
+        "0.1"
+      ],
+      "filament_soluble": [
+        "1"
+      ],
+      "filament_type": [
+        "PVA"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "nozzle_temperature": [
+        "220"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "220"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "supertack_plate_temp": [
+        "35"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "35"
+      ],
+      "slow_down_layer_time": [
+        "4"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "temperature_vitrification": [
+        "45"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "filament_flow_ratio": [
+        "0.95"
+      ]
+    },
+    "fdm_filament_sbs": {
+      "type": "filament",
+      "name": "fdm_filament_sbs",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "filament_max_volumetric_speed": [
+        "12"
+      ],
+      "filament_multitool_ramming_flow": [
+        "12"
+      ],
+      "filament_type": [
+        "SBS"
+      ],
+      "filament_density": [
+        "1.02"
+      ],
+      "filament_cost": [
+        "15"
+      ],
+      "cool_plate_temp": [
+        "70"
+      ],
+      "eng_plate_temp": [
+        "70"
+      ],
+      "hot_plate_temp": [
+        "70"
+      ],
+      "textured_plate_temp": [
+        "70"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "70"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "70"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "70"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "70"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "235"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "0"
+      ],
+      "fan_min_speed": [
+        "0"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "close_fan_the_first_x_layers": [
+        "3"
+      ],
+      "nozzle_temperature": [
+        "235"
+      ],
+      "temperature_vitrification": [
+        "70"
+      ],
+      "nozzle_temperature_range_low": [
+        "215"
+      ],
+      "nozzle_temperature_range_high": [
+        "250"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "slow_down_layer_time": [
+        "4"
+      ],
+      "additional_cooling_fan_speed": [
+        "40"
+      ]
+    },
+    "fdm_filament_tpu": {
+      "type": "filament",
+      "name": "fdm_filament_tpu",
+      "inherits": "fdm_filament_common",
+      "from": "system",
+      "instantiation": "false",
+      "additional_cooling_fan_speed": [
+        "70"
+      ],
+      "close_fan_the_first_x_layers": [
+        "1"
+      ],
+      "supertack_plate_temp": [
+        "0"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "0"
+      ],
+      "cool_plate_temp": [
+        "30"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "30"
+      ],
+      "eng_plate_temp": [
+        "30"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "30"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "filament_cost": [
+        "20"
+      ],
+      "filament_density": [
+        "1.24"
+      ],
+      "filament_max_volumetric_speed": [
+        "3.2"
+      ],
+      "filament_multitool_ramming": [
+        "0"
+      ],
+      "filament_multitool_ramming_flow": [
+        "3.2"
+      ],
+      "filament_multitool_ramming_volume": [
+        "0.1"
+      ],
+      "filament_retraction_length": [
+        "0.4"
+      ],
+      "filament_type": [
+        "TPU"
+      ],
+      "hot_plate_temp": [
+        "35"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "35"
+      ],
+      "nozzle_temperature": [
+        "240"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "240"
+      ],
+      "nozzle_temperature_range_high": [
+        "250"
+      ],
+      "nozzle_temperature_range_low": [
+        "200"
+      ],
+      "reduce_fan_stop_start_freq": [
+        "1"
+      ],
+      "temperature_vitrification": [
+        "30"
+      ],
+      "textured_plate_temp": [
+        "35"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "35"
+      ]
+    },
+    "M1D ABS": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D ABS",
+      "inherits": "Generic ABS @System",
+      "filament_cooling_final_speed": [
+        "3.5"
+      ],
+      "filament_cooling_initial_speed": [
+        "10"
+      ],
+      "filament_cooling_moves": [
+        "2"
+      ],
+      "filament_load_time": [
+        "10.5"
+      ],
+      "filament_loading_speed": [
+        "10"
+      ],
+      "filament_loading_speed_start": [
+        "50"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_flow": [
+        "40"
+      ],
+      "filament_stamping_distance": [
+        "45"
+      ],
+      "filament_stamping_loading_speed": [
+        "29"
+      ],
+      "filament_unload_time": [
+        "8.5"
+      ],
+      "filament_unloading_speed": [
+        "100"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "filament_max_volumetric_speed": [
+        "15"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "265"
+      ],
+      "nozzle_temperature": [
+        "260"
+      ],
+      "nozzle_temperature_range_low": [
+        "240"
+      ],
+      "nozzle_temperature_range_high": [
+        "280"
+      ],
+      "chamber_temperature": [
+        "60"
+      ],
+      "chamber_minimal_temperature": [
+        "60"
+      ],
+      "supertack_plate_temp": [
+        "50"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "50"
+      ],
+      "cool_plate_temp": [
+        "50"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "50"
+      ],
+      "textured_cool_plate_temp": [
+        "80"
+      ],
+      "textured_cool_plate_temp_initial_layer": [
+        "80"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "100"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "100"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "50"
+      ],
+      "fan_max_speed": [
+        "50"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "25%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D ASA": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D ASA",
+      "inherits": "Generic ASA @System",
+      "filament_cooling_final_speed": [
+        "3.5"
+      ],
+      "filament_cooling_initial_speed": [
+        "10"
+      ],
+      "filament_cooling_moves": [
+        "2"
+      ],
+      "filament_load_time": [
+        "10.5"
+      ],
+      "filament_loading_speed": [
+        "10"
+      ],
+      "filament_loading_speed_start": [
+        "50"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_flow": [
+        "40"
+      ],
+      "filament_stamping_distance": [
+        "45"
+      ],
+      "filament_stamping_loading_speed": [
+        "29"
+      ],
+      "filament_unload_time": [
+        "8.5"
+      ],
+      "filament_unloading_speed": [
+        "100"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "filament_max_volumetric_speed": [
+        "15"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "260"
+      ],
+      "nozzle_temperature": [
+        "255"
+      ],
+      "nozzle_temperature_range_low": [
+        "220"
+      ],
+      "nozzle_temperature_range_high": [
+        "260"
+      ],
+      "chamber_temperature": [
+        "60"
+      ],
+      "chamber_minimal_temperature": [
+        "60"
+      ],
+      "supertack_plate_temp": [
+        "60"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "60"
+      ],
+      "cool_plate_temp": [
+        "60"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "textured_cool_plate_temp": [
+        "60"
+      ],
+      "textured_cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "100"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "100"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "60"
+      ],
+      "fan_max_speed": [
+        "60"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D PA-CF": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D PA-CF",
+      "inherits": "Generic PA-CF @System",
+      "filament_cooling_final_speed": [
+        "3.5"
+      ],
+      "filament_cooling_initial_speed": [
+        "10"
+      ],
+      "filament_cooling_moves": [
+        "2"
+      ],
+      "filament_load_time": [
+        "10.5"
+      ],
+      "filament_loading_speed": [
+        "10"
+      ],
+      "filament_loading_speed_start": [
+        "50"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_flow": [
+        "40"
+      ],
+      "filament_stamping_distance": [
+        "45"
+      ],
+      "filament_stamping_loading_speed": [
+        "29"
+      ],
+      "filament_unload_time": [
+        "8.5"
+      ],
+      "filament_unloading_speed": [
+        "100"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "filament_max_volumetric_speed": [
+        "6"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "285"
+      ],
+      "nozzle_temperature": [
+        "285"
+      ],
+      "nozzle_temperature_range_low": [
+        "250"
+      ],
+      "nozzle_temperature_range_high": [
+        "300"
+      ],
+      "chamber_temperature": [
+        "60"
+      ],
+      "chamber_minimal_temperature": [
+        "60"
+      ],
+      "supertack_plate_temp": [
+        "60"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "60"
+      ],
+      "cool_plate_temp": [
+        "60"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "textured_cool_plate_temp": [
+        "60"
+      ],
+      "textured_cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "100"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "100"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "60"
+      ],
+      "fan_max_speed": [
+        "60"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D PA": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D PA",
+      "inherits": "Generic PA @System",
+      "filament_cooling_final_speed": [
+        "3.5"
+      ],
+      "filament_cooling_initial_speed": [
+        "10"
+      ],
+      "filament_cooling_moves": [
+        "2"
+      ],
+      "filament_load_time": [
+        "10.5"
+      ],
+      "filament_loading_speed": [
+        "10"
+      ],
+      "filament_loading_speed_start": [
+        "50"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_flow": [
+        "40"
+      ],
+      "filament_stamping_distance": [
+        "45"
+      ],
+      "filament_stamping_loading_speed": [
+        "29"
+      ],
+      "filament_unload_time": [
+        "8.5"
+      ],
+      "filament_unloading_speed": [
+        "100"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "filament_max_volumetric_speed": [
+        "15"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "270"
+      ],
+      "nozzle_temperature": [
+        "260"
+      ],
+      "nozzle_temperature_range_low": [
+        "240"
+      ],
+      "nozzle_temperature_range_high": [
+        "290"
+      ],
+      "chamber_temperature": [
+        "60"
+      ],
+      "chamber_minimal_temperature": [
+        "60"
+      ],
+      "supertack_plate_temp": [
+        "60"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "60"
+      ],
+      "cool_plate_temp": [
+        "60"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "textured_cool_plate_temp": [
+        "60"
+      ],
+      "textured_cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "100"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "100"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "60"
+      ],
+      "fan_max_speed": [
+        "60"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D PC": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D PC",
+      "inherits": "Generic PC @System",
+      "filament_cooling_final_speed": [
+        "3.5"
+      ],
+      "filament_cooling_initial_speed": [
+        "10"
+      ],
+      "filament_cooling_moves": [
+        "2"
+      ],
+      "filament_load_time": [
+        "10.5"
+      ],
+      "filament_loading_speed": [
+        "10"
+      ],
+      "filament_loading_speed_start": [
+        "50"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_flow": [
+        "40"
+      ],
+      "filament_stamping_distance": [
+        "45"
+      ],
+      "filament_stamping_loading_speed": [
+        "29"
+      ],
+      "filament_unload_time": [
+        "8.5"
+      ],
+      "filament_unloading_speed": [
+        "100"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "filament_max_volumetric_speed": [
+        "15"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "285"
+      ],
+      "nozzle_temperature": [
+        "275"
+      ],
+      "nozzle_temperature_range_low": [
+        "260"
+      ],
+      "nozzle_temperature_range_high": [
+        "310"
+      ],
+      "chamber_temperature": [
+        "60"
+      ],
+      "chamber_minimal_temperature": [
+        "60"
+      ],
+      "supertack_plate_temp": [
+        "60"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "60"
+      ],
+      "cool_plate_temp": [
+        "60"
+      ],
+      "cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "textured_cool_plate_temp": [
+        "60"
+      ],
+      "textured_cool_plate_temp_initial_layer": [
+        "60"
+      ],
+      "eng_plate_temp": [
+        "100"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "100"
+      ],
+      "hot_plate_temp": [
+        "100"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "100"
+      ],
+      "textured_plate_temp": [
+        "100"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "100"
+      ],
+      "fan_min_speed": [
+        "60"
+      ],
+      "fan_max_speed": [
+        "60"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D PETG": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D PETG",
+      "inherits": "Generic PETG @System",
+      "filament_cooling_final_speed": [
+        "3.5"
+      ],
+      "filament_cooling_initial_speed": [
+        "10"
+      ],
+      "filament_cooling_moves": [
+        "2"
+      ],
+      "filament_load_time": [
+        "10.5"
+      ],
+      "filament_loading_speed": [
+        "10"
+      ],
+      "filament_loading_speed_start": [
+        "50"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_flow": [
+        "40"
+      ],
+      "filament_stamping_distance": [
+        "45"
+      ],
+      "filament_stamping_loading_speed": [
+        "29"
+      ],
+      "filament_unload_time": [
+        "8.5"
+      ],
+      "filament_unloading_speed": [
+        "100"
+      ],
+      "filament_flow_ratio": [
+        "1.02"
+      ],
+      "enable_pressure_advance": [
+        "1"
+      ],
+      "pressure_advance": [
+        "0.008"
+      ],
+      "filament_max_volumetric_speed": [
+        "8"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "245"
+      ],
+      "nozzle_temperature": [
+        "245"
+      ],
+      "nozzle_temperature_range_low": [
+        "210"
+      ],
+      "nozzle_temperature_range_high": [
+        "250"
+      ],
+      "supertack_plate_temp": [
+        "40"
+      ],
+      "supertack_plate_temp_initial_layer": [
+        "40"
+      ],
+      "eng_plate_temp": [
+        "70"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "70"
+      ],
+      "hot_plate_temp": [
+        "70"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "70"
+      ],
+      "textured_plate_temp": [
+        "70"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "70"
+      ],
+      "fan_min_speed": [
+        "60"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "12"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "10%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "50"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D PLA @0.2 nozzle": {
+      "type": "filament",
+      "name": "M1D PLA @0.2 nozzle",
+      "inherits": "M1D PLA",
+      "from": "system",
+      "setting_id": "GFSA04",
+      "instantiation": "true",
+      "filament_id": "GFL99",
+      "filament_flow_ratio": [
+        "1.078"
+      ],
+      "filament_max_volumetric_speed": [
+        "2"
+      ],
+      "compatible_prints": [],
+      "compatible_printers": [
+        "Sovol M1D 0.2 nozzle"
+      ]
+    },
+    "M1D PLA @0.20mm": {
+      "type": "filament",
+      "name": "M1D PLA @0.20mm",
+      "inherits": "M1D PLA",
+      "from": "system",
+      "setting_id": "US888xPXEs97zFjX",
+      "instantiation": "true",
+      "filament_id": "GFL99",
+      "filament_flow_ratio": [
+        "0.93"
+      ],
+      "enable_pressure_advance": [
+        "1"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle"
+      ],
+      "compatible_prints": [
+        "0.20mm Standard @Sovol M1D 0.4 nozzle",
+        "0.20mm Strength @Sovol M1D 0.4 nozzle"
+      ]
+    },
+    "M1D PLA @0.6 nozzle": {
+      "type": "filament",
+      "name": "M1D PLA @0.6 nozzle",
+      "inherits": "M1D PLA",
+      "from": "system",
+      "setting_id": "GFSA04",
+      "instantiation": "true",
+      "filament_id": "GFL99",
+      "filament_flow_ratio": [
+        "0.903"
+      ],
+      "compatible_prints": [],
+      "compatible_printers": [
+        "Sovol M1D 0.6 nozzle"
+      ]
+    },
+    "M1D PLA @0.8 nozzle": {
+      "type": "filament",
+      "name": "M1D PLA @0.8 nozzle",
+      "inherits": "M1D PLA",
+      "from": "system",
+      "setting_id": "GFSA04",
+      "instantiation": "true",
+      "filament_id": "GFL99",
+      "filament_flow_ratio": [
+        "0.903"
+      ],
+      "compatible_prints": [],
+      "compatible_printers": [
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D PLA-CF": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D PLA-CF",
+      "inherits": "Generic PLA-CF @System",
+      "filament_cooling_final_speed": [
+        "3.5"
+      ],
+      "filament_cooling_initial_speed": [
+        "10"
+      ],
+      "filament_cooling_moves": [
+        "2"
+      ],
+      "filament_load_time": [
+        "10.5"
+      ],
+      "filament_loading_speed": [
+        "10"
+      ],
+      "filament_loading_speed_start": [
+        "50"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_flow": [
+        "40"
+      ],
+      "filament_stamping_distance": [
+        "45"
+      ],
+      "filament_stamping_loading_speed": [
+        "29"
+      ],
+      "filament_unload_time": [
+        "8.5"
+      ],
+      "filament_unloading_speed": [
+        "100"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "filament_max_volumetric_speed": [
+        "15"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "225"
+      ],
+      "nozzle_temperature": [
+        "220"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D PLA-Silk": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "name": "M1D PLA-Silk",
+      "inherits": "M1D PLA",
+      "from": "system",
+      "setting_id": "GFSA04",
+      "instantiation": "true",
+      "filament_id": "GFL99",
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.026"
+      ],
+      "filament_max_volumetric_speed": [
+        "8"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "230"
+      ],
+      "nozzle_temperature": [
+        "230"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "nozzle_temperature_range_high": [
+        "250"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "70"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D PLA": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "name": "M1D PLA",
+      "renamed_from": "M1D PLA @0.20mm",
+      "inherits": "Generic PLA @System",
+      "from": "system",
+      "setting_id": "GFSA04",
+      "instantiation": "true",
+      "filament_id": "GFL99",
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.036"
+      ],
+      "filament_max_volumetric_speed": [
+        "15"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "220"
+      ],
+      "nozzle_temperature": [
+        "215"
+      ],
+      "nozzle_temperature_range_low": [
+        "190"
+      ],
+      "nozzle_temperature_range_high": [
+        "250"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "10"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "6"
+      ],
+      "slow_down_min_speed": [
+        "10"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle"
+      ],
+      "compatible_prints": [
+        "0.08mm Extra Fine @Sovol M1D 0.4 nozzle",
+        "0.08mm High Quality @Sovol M1D 0.4 nozzle",
+        "0.12mm Fine @Sovol M1D 0.4 nozzle",
+        "0.12mm High Quality @Sovol M1D 0.4 nozzle",
+        "0.16mm High Quality @Sovol M1D 0.4 nozzle",
+        "0.16mm Optimal @Sovol M1D 0.4 nozzle",
+        "0.20mm Standard @Sovol M1D 0.4 nozzle",
+        "0.20mm Strength @Sovol M1D 0.4 nozzle",
+        "0.24mm Draft @Sovol M1D 0.4 nozzle",
+        "0.28mm Extra Draft @Sovol M1D 0.4 nozzle"
+      ]
+    },
+    "M1D PVA": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D PVA",
+      "inherits": "Generic PVA @System",
+      "filament_cooling_final_speed": [
+        "3.5"
+      ],
+      "filament_cooling_initial_speed": [
+        "10"
+      ],
+      "filament_cooling_moves": [
+        "2"
+      ],
+      "filament_load_time": [
+        "10.5"
+      ],
+      "filament_loading_speed": [
+        "10"
+      ],
+      "filament_loading_speed_start": [
+        "50"
+      ],
+      "filament_multitool_ramming": [
+        "1"
+      ],
+      "filament_multitool_ramming_flow": [
+        "40"
+      ],
+      "filament_stamping_distance": [
+        "45"
+      ],
+      "filament_stamping_loading_speed": [
+        "29"
+      ],
+      "filament_unload_time": [
+        "8.5"
+      ],
+      "filament_unloading_speed": [
+        "100"
+      ],
+      "filament_flow_ratio": [
+        "0.98"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "filament_max_volumetric_speed": [
+        "3"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "210"
+      ],
+      "nozzle_temperature": [
+        "210"
+      ],
+      "nozzle_temperature_range_low": [
+        "195"
+      ],
+      "nozzle_temperature_range_high": [
+        "230"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "60"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "12"
+      ],
+      "slow_down_min_speed": [
+        "5"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "50%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D TPU-80A": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D TPU-80A",
+      "inherits": "Generic TPU @System",
+      "filament_max_volumetric_speed": [
+        "2"
+      ],
+      "filament_flow_ratio": [
+        "1.12"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "240"
+      ],
+      "nozzle_temperature": [
+        "240"
+      ],
+      "nozzle_temperature_range_low": [
+        "200"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "12"
+      ],
+      "slow_down_min_speed": [
+        "5"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "95%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "filament_retraction_length": [
+        "nil"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "0"
+      ],
+      "filament_wipe": [
+        "nil"
+      ],
+      "filament_wipe_distance": [
+        "nil"
+      ],
+      "filament_retract_before_wipe": [
+        "nil"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D TPU-85A": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D TPU-85A",
+      "inherits": "Generic TPU @System",
+      "filament_max_volumetric_speed": [
+        "2"
+      ],
+      "filament_flow_ratio": [
+        "1.12"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "240"
+      ],
+      "nozzle_temperature": [
+        "240"
+      ],
+      "nozzle_temperature_range_low": [
+        "200"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "12"
+      ],
+      "slow_down_min_speed": [
+        "5"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "95%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "filament_retraction_length": [
+        "nil"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "0"
+      ],
+      "filament_wipe": [
+        "nil"
+      ],
+      "filament_wipe_distance": [
+        "nil"
+      ],
+      "filament_retract_before_wipe": [
+        "nil"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D TPU-90A": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "Zsq8HYUwUlCFp44t",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D TPU-90A",
+      "inherits": "Generic TPU @System",
+      "filament_max_volumetric_speed": [
+        "2.5"
+      ],
+      "filament_flow_ratio": [
+        "1.02"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "235"
+      ],
+      "nozzle_temperature": [
+        "235"
+      ],
+      "nozzle_temperature_range_low": [
+        "200"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "12"
+      ],
+      "slow_down_min_speed": [
+        "5"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "95%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "filament_retraction_length": [
+        "nil"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "0"
+      ],
+      "filament_wipe": [
+        "nil"
+      ],
+      "filament_wipe_distance": [
+        "nil"
+      ],
+      "filament_retract_before_wipe": [
+        "nil"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D TPU-95A": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D TPU-95A",
+      "inherits": "Generic TPU @System",
+      "filament_max_volumetric_speed": [
+        "3"
+      ],
+      "filament_flow_ratio": [
+        "1.02"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "235"
+      ],
+      "nozzle_temperature": [
+        "235"
+      ],
+      "nozzle_temperature_range_low": [
+        "200"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "12"
+      ],
+      "slow_down_min_speed": [
+        "5"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "95%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "filament_retraction_length": [
+        "nil"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "0"
+      ],
+      "filament_wipe": [
+        "nil"
+      ],
+      "filament_wipe_distance": [
+        "nil"
+      ],
+      "filament_retract_before_wipe": [
+        "nil"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    },
+    "M1D TPU": {
+      "type": "filament",
+      "filament_vendor": [
+        "Sovol"
+      ],
+      "filament_id": "GFL99",
+      "setting_id": "GFSA04",
+      "from": "system",
+      "instantiation": "true",
+      "name": "M1D TPU",
+      "inherits": "Generic TPU @System",
+      "filament_max_volumetric_speed": [
+        "3"
+      ],
+      "filament_flow_ratio": [
+        "1.02"
+      ],
+      "enable_pressure_advance": [
+        "0"
+      ],
+      "pressure_advance": [
+        "0.035"
+      ],
+      "nozzle_temperature_initial_layer": [
+        "225"
+      ],
+      "nozzle_temperature": [
+        "225"
+      ],
+      "nozzle_temperature_range_low": [
+        "200"
+      ],
+      "nozzle_temperature_range_high": [
+        "240"
+      ],
+      "eng_plate_temp": [
+        "55"
+      ],
+      "eng_plate_temp_initial_layer": [
+        "55"
+      ],
+      "hot_plate_temp": [
+        "55"
+      ],
+      "hot_plate_temp_initial_layer": [
+        "55"
+      ],
+      "textured_plate_temp": [
+        "55"
+      ],
+      "textured_plate_temp_initial_layer": [
+        "55"
+      ],
+      "fan_min_speed": [
+        "100"
+      ],
+      "fan_max_speed": [
+        "100"
+      ],
+      "fan_cooling_layer_time": [
+        "100"
+      ],
+      "full_fan_speed_layer": [
+        "3"
+      ],
+      "slow_down_layer_time": [
+        "12"
+      ],
+      "slow_down_min_speed": [
+        "5"
+      ],
+      "overhang_fan_speed": [
+        "100"
+      ],
+      "overhang_fan_threshold": [
+        "95%"
+      ],
+      "temperature_vitrification": [
+        "60"
+      ],
+      "activate_air_filtration": [
+        "0"
+      ],
+      "filament_retraction_length": [
+        "nil"
+      ],
+      "during_print_exhaust_fan_speed": [
+        "70"
+      ],
+      "complete_print_exhaust_fan_speed": [
+        "0"
+      ],
+      "filament_wipe": [
+        "1"
+      ],
+      "filament_wipe_distance": [
+        "4"
+      ],
+      "filament_retract_before_wipe": [
+        "0"
+      ],
+      "compatible_printers": [
+        "Sovol M1D 0.4 nozzle",
+        "Sovol M1D 0.2 nozzle",
+        "Sovol M1D 0.6 nozzle",
+        "Sovol M1D 0.8 nozzle"
+      ]
+    }
+  },
+  "source_description": "Original M1D material profiles supplied by the user + OrcaSlicer v2.5.4 generic material bases."
+}

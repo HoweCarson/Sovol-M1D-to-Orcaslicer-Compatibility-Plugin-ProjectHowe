@@ -1,0 +1,55 @@
+PROJECT HOWE — M1D PRESET TOOL v1.2.8 | TESTER PACKAGE
+Windows • OrcaSlicer 2.5.4 / 2.5.5 • Sovol M1D (7 × 0.4 mm)
+Includes OrcaSlicer-M1D Compatibility Plugin v0.2.0-beta.5 (development candidate)
+
+QUICK START
+1. Back up important printer, process, filament and project presets.
+2. Install OrcaSlicer 2.5.4 / 2.5.5 and Python 3.10+ with Tcl/Tk if needed.
+3. Extract the ENTIRE ZIP into a normal folder. Keep all folders together.
+4. Close OrcaSlicer. Double-click M1D Preset Tool.cmd normally (no manual
+   administrator launch). Choose Install M1D & Plugin. Both components
+   are included; no separate plugin download or import is needed.
+5. Click Install selected and follow the prompts. For Windows UAC, approve
+   using your same account. The first-time warning defaults to No.
+6. Launch OrcaSlicer, enable Sovol M1D 0.4 nozzle in the printer wizard or
+   Add Printers. In Help & Setup, follow Activate printer and Plugin
+   permissions. Approve Full access ONLY if you trust this plugin.
+7. Set M1D G-code Processing as the active process's slicing pipeline
+   plugin. Use Correct slicing pipeline or optionally enable automatic
+   correction in M1D Controls > Settings & diagnostics. Reslice and
+   verify your local G-code. Full instructions are in Help & Setup.
+
+Every setup step is available within Help & Setup.
+Use Filament Migrator & Repair from Home for existing custom presets.
+
+BEFORE PRINTING
+Start with offline exports, inspect G-code, and supervise hardware tests.
+Do not print unprocessed M1D G-code; the plugin is a beta, not a safety
+certification. Native network post-processing is included. Test upload-only first and
+review the uploaded file; prior tester reports success on both versions,
+but this combined package still requires native testing.
+
+UPDATING THE PLUGIN
+Close OrcaSlicer; replace Plugin/OrcaSlicer_M1D_Compatibility.py with the
+next trusted compatible build using the same filename. Open the installer,
+select the plugin component, click Refresh and Install selected. To switch
+intentionally from a newer-comparing experimental build, use Force plugin
+install, review both versions and confirm. Approve permissions again.
+
+LOGS AND BACKUPS
+Installer log: %LOCALAPPDATA%\Project Howe\M1D Preset Tool.log
+Vendor backups: %LOCALAPPDATA%\Project Howe\M1D Vendor Backups
+Plugin backups: %LOCALAPPDATA%\Project Howe\M1D Plugin Backups
+Plugin debug log: %LOCALAPPDATA%\OrcaSlicer-M1D\logs\debug_0.log
+Migration/repair reports and backups: selected output directory.
+Review logs before sharing; they may contain private paths and filenames.
+
+Project Howe — unofficial integration; native Sovol vendor and original
+printer cover/bed assets belong to their respective owners. Target is the
+verified Sovol OPC revision 2.4.0.11 (exact original or patched hash);
+other versions are refused rather than overwritten. The plugin targets
+OrcaSlicer 2.5.4 / 2.5.5. Native vendor compatibility depends on the
+exact vendor payload. CustomTkinter, darkdetect and packaging
+redistribution notices/licenses are retained in UI Runtime/*dist-info/.
+No firmware is included. The installer does not execute plugin code or
+automatically grant permissions. The included plugin is a development candidate; review the exported G-code before printing.

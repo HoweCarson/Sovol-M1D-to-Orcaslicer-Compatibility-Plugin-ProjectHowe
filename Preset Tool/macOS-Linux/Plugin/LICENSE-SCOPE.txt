@@ -1,0 +1,1 @@
+GPL-3.0-only applies to the original Project Howe plugin. Third-party printer profiles, assets and UI libraries retain their own terms; verify redistribution rights before public release. Installer source licensing scope remains to be confirmed.

@@ -1,0 +1,58 @@
+{
+  "format": 2,
+  "version": "2.4.0.11",
+  "original_sha256": "006569bfe78fad566c2a6ad293822a558d55efe20ea05df41a5101b6396f6567",
+  "patched_sha256": "ead8fd6967e715a849088a88292f53e2c351671a1c8e7c4f193afc1a83dcca01",
+  "original_counts": {
+    "process": 53,
+    "filament": 32,
+    "machine": 34
+  },
+  "new_counts": {
+    "process": 64,
+    "filament": 48,
+    "machine": 35
+  },
+  "new_presets": {
+    "machine": [
+      "Sovol M1D 0.4 nozzle"
+    ],
+    "process": [
+      "0.08mm Extra Fine @Sovol M1D 0.4 nozzle",
+      "0.08mm High Quality @Sovol M1D 0.4 nozzle",
+      "0.12mm Fine @Sovol M1D 0.4 nozzle",
+      "0.12mm High Quality @Sovol M1D 0.4 nozzle",
+      "0.16mm High Quality @Sovol M1D 0.4 nozzle",
+      "0.16mm Optimal @Sovol M1D 0.4 nozzle",
+      "0.20mm Standard @Sovol M1D 0.4 nozzle",
+      "0.20mm Standard @Sovol M1D 0.4 nozzle - CDH",
+      "0.20mm Strength @Sovol M1D 0.4 nozzle",
+      "0.24mm Draft @Sovol M1D 0.4 nozzle",
+      "0.28mm Extra Draft @Sovol M1D 0.4 nozzle"
+    ],
+    "filament": [
+      "M1D ABS",
+      "M1D ASA",
+      "M1D PA",
+      "M1D PA-CF",
+      "M1D PC",
+      "M1D PETG",
+      "M1D PLA",
+      "M1D PLA @0.20mm",
+      "M1D PLA-CF",
+      "M1D PLA-Silk",
+      "M1D PVA",
+      "M1D TPU",
+      "M1D TPU-80A",
+      "M1D TPU-85A",
+      "M1D TPU-90A",
+      "M1D TPU-95A"
+    ]
+  },
+  "files": {
+    "Sovol.opc": "ead8fd6967e715a849088a88292f53e2c351671a1c8e7c4f193afc1a83dcca01",
+    "Sovol/Sovol M1D_cover.png": "b1574a06ed05e24746e2d5a5118f29583637ef92e7d417d4b8852bb6b2a4c25c",
+    "Sovol/sovol_m1d_buildplate_model.stl": "9ebd92f8589998dabbadbe8f2559d459f946c98ce918490b4cd1e0e59fc626c3",
+    "Sovol/sovol_m1d_buildplate_texture.png": "31f950f4bcc0127d3325da217142a622c9593b42d2bfd58d2d9322f5dd730149"
+  }
+}

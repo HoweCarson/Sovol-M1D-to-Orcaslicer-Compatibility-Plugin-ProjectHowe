@@ -1,0 +1,48 @@
+PROJECT HOWE — SOVOL M1D PRESET TOOL 1.2.8-posix.1
+macOS / Linux EXPERIMENTAL • includes M1D plugin 0.2.0-beta.5 (development candidate)
+
+Native platform testing is pending. Windows remains the verified release platform.
+Back up projects and export important presets before testing. Do not run as root.
+
+1. Extract all files. Install Python 3.10+ with Tcl/Tk (verify with
+   python3 -m tkinter). On macOS use a Python distribution with Tk, e.g.
+   python.org. On Linux install your distribution's Python Tk package
+   (e.g. python3-tk on Debian/Ubuntu). The GUI runtime is bundled.
+2. Open OrcaSlicer 2.5.4 or 2.5.5, complete the setup wizard, then fully quit.
+3. From a terminal in the extracted folder run: python3 preset_tool.py
+   Alternatively run the included .command (macOS) or .sh (Linux) launcher.
+   The macOS launcher is an unsigned script, not a signed/notarized app.
+4. Confirm the detected configuration path. If multiple installations are
+   found, use Orca's Show Configuration Folder to identify the correct one,
+   then run: python3 preset_tool.py --config "/full/path/to/OrcaSlicer"
+5. Plugin-only is selected by default. Check status, then Install selected.
+   If registration fails, install Plugin/OrcaSlicer_M1D_Compatibility.py
+   manually through OrcaSlicer's Plugins window. Do not rename the file.
+6. In Orca's Plugins window activate the plugin and grant Full access ONLY
+   if you trust it. Select M1D, open M1D Controls if needed, verify the
+   M1D G-code Processing slicing pipeline is enabled, then reslice.
+7. Native printer installation is OPTIONAL and EXPERIMENTAL. First enable
+   any stock Sovol in Orca and quit. Only an exact supported active
+   system/Sovol.opc (revision 2.4.0.11, factory or patched hash) is accepted.
+   Check the printer option, preview and confirm. No app bundle, AppImage
+   or system files are changed. Orca may overwrite its cache on restart;
+   if the printer is absent, restore the backup and report the result.
+8. Filament Migrator & Repair is included. Prefer preview and ZIP output
+   first; inspect reports before direct installation. Use copied presets.
+
+Test local G-code export offline before network send. Verify the processed
+output contains the M1D version and SUCCESS markers. Native platform
+plugin callbacks, GUI, OPC visibility/persistence, and printer/network
+behavior have not been verified yet. See the repository user guide.
+
+Paths:
+macOS config: ~/Library/Application Support/OrcaSlicer
+Linux config: ~/.config/OrcaSlicer or $XDG_CONFIG_HOME/OrcaSlicer
+Flatpak candidate: ~/.var/app/com.orcaslicer.OrcaSlicer/config/OrcaSlicer
+Flatpak sandbox behavior is not tested.
+Backups/log: ~/Library/Application Support/Project Howe (macOS)
+             ~/.local/share/Project Howe (Linux)
+Plugin logs: ~/OrcaSlicer-M1D/logs (unless LOCALAPPDATA is set).
+
+Restore backup from the installer with Orca closed; choose the matching
+transaction. It will refuse to overwrite newer or unexpectedly changed bytes.
