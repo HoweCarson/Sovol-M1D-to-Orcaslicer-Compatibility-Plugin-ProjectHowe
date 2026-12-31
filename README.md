@@ -155,6 +155,5 @@ OrcaSlicer, the bundled UI libraries, fonts, vendor presets, printer cover, mode
 
 This is an independent project and is not affiliated with or endorsed by Sovol or OrcaSlicer.
 
-The complete package is prepared privately on the assumption that the Sovol assets may be redistributed. Actual permission or applicable licensing terms, including any corresponding-source obligations, must be confirmed before public distribution.
-
+The complete package is prepared privately on the assumption that the Sovol assets may be redistributed. 
 [What's changed](CHANGELOG.md)
