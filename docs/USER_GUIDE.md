@@ -2,6 +2,8 @@
 
 [Back to README](../README.md)
 
+The screenshots below are from Windows, using plugin v0.2.0-beta.5 and Preset Tool v1.2.8.
+
 ## Preset Tool
 
 The companion M1D Preset Tool is intended to make the switch to OrcaSlicer easier. It installs the printer and plugin and includes tools to transfer or repair filament presets. The repository includes two complete installer folders with their respective source files, runtime, printer assets and bundled plugin. The Windows and experimental macOS/Linux versions are kept separate.
@@ -16,6 +18,40 @@ The companion M1D Preset Tool is intended to make the switch to OrcaSlicer easie
 6. Follow the [plugin activation steps](../README.md#installation), including Full access and the M1D G-code Processing slicing pipeline.
 
 If the tool does not recognize your vendor preset revision, please don't force the installation. Report the revision and error instead.
+
+<details>
+<summary>Installation and printer selection screenshots</summary>
+
+**Install M1D & Plugin** — Select the components you want to install. The installer shows the detected plugin version and installation options.
+
+<img src="images/screenshots/preset-tool-install.png" width="720" alt="Windows M1D installer with printer and plugin selected, plugin version status, backup and install controls; local paths redacted">
+
+**Add Printers** — Enable the M1D in the Sovol section of OrcaSlicer's printer list.
+
+<img src="images/screenshots/orca-add-printers.webp" width="620" alt="OrcaSlicer Add Printers showing the M1D among the Sovol printer models">
+
+</details>
+
+### Plugin activation and permissions
+
+Open **File → Plugins**, activate the OrcaSlicer-M1D Compatibility Plugin, then select its **Permissions** tab. Enable Full access ONLY if you trust this plugin. Full access bypasses OrcaSlicer's permission checks, so review the source before granting it.
+
+<details>
+<summary>Plugin activation and slicing pipeline screenshots</summary>
+
+**Plugins** — Check that the M1D plugin is activated.
+
+<img src="images/screenshots/orca-plugin-manager.webp" width="650" alt="OrcaSlicer plugin manager showing the M1D Compatibility Plugin activated, with the Permissions tab selected">
+
+**Full access** — This screenshot shows where the switch is located; it is shown off. Enable it yourself only if you trust the plugin.
+
+<img src="images/screenshots/orca-full-access.webp" width="720" alt="Permissions tab showing the Full access switch in its off position and the permission warning">
+
+**Slicing pipeline plugin** — Under Advanced process settings, verify that M1D G-code Processing is selected before slicing and exporting.
+
+<img src="images/screenshots/orca-slicing-pipeline.webp" width="416" alt="OrcaSlicer slicing pipeline plugin list containing M1D G-code Processing">
+
+</details>
 
 ### macOS and Linux (experimental)
 
@@ -42,6 +78,27 @@ If you already imported a filament but it doesn't appear under the M1D, use **Re
 
 Once you reopen OrcaSlicer, check that the material appears in the filament list, including on your saved M1D printer preset. Verify temperature, flow, pressure advance, volumetric speed and other calibration settings before printing. Migration does not recalibrate the filament or transfer every process setting.
 
+<details>
+<summary>Filament transfer, repair and setup screenshots</summary>
+
+**Transfer filaments** — Scan the SovolSlicer source and select the presets to transfer. Select an OrcaSlicer destination before transferring.
+
+<img src="images/screenshots/filament-transfer.png" width="720" alt="Filament Migrator transfer tab showing one scanned and selected filament, with the local source path redacted">
+
+**Repair presets** — Preview compatibility changes and review the Needs review entries before applying.
+
+<img src="images/screenshots/filament-repair.webp" width="720" alt="Filament Migrator repair tab showing proposed, optional and unchanged presets">
+
+**Filament list** — Once installed, check your custom presets under User presets and the supplied M1D presets under Sovol.
+
+<img src="images/screenshots/orca-filament-presets.webp" width="427" alt="OrcaSlicer filament dropdown showing user presets and the Sovol M1D system filament presets">
+
+**Help & Setup** — The Preset Tool also has instructions for installing, activating the printer, managing permissions, transferring and repairing filaments.
+
+<img src="images/screenshots/preset-tool-help.png" width="680" alt="Built-in Help and Setup window showing the filament transfer instructions">
+
+</details>
+
 ## Using the plugin
 
 | Mode | What to select | Usable area (stock preset) |
@@ -55,6 +112,19 @@ Multi is the default mode. Single, Copy and Mirror slice with Filament 1's setti
 
 After changing mode, tools, geometry or relevant settings, reslice the affected plates. Check the actual OrcaSlicer bed and nozzle ranges; automatic geometry management depends on the host's preset readback. Before saving a machine preset, restore the original geometry and avoid saving temporary mode-specific values.
 
+<details>
+<summary>View the four print modes</summary>
+
+| Multi | Single |
+| :---: | :---: |
+| <img src="images/screenshots/mode-multi.webp" width="275" alt="Multi mode with seven filaments configured"> | <img src="images/screenshots/mode-single.webp" width="275" alt="Single mode with T1 selected and a 360 by 300 mm printable area"> |
+| **Copy** | **Mirror** |
+| <img src="images/screenshots/mode-copy.webp" width="275" alt="Copy mode with T0 and T1, and a 178 by 300 mm printable area"> | <img src="images/screenshots/mode-mirror.webp" width="275" alt="Mirror mode with T0 and T5, and a 138 by 300 mm printable area"> |
+
+The teal areas in the mode diagrams show the usable print area. Copy and Mirror require T0 and one right-side tool; Single uses only the selected tool.
+
+</details>
+
 ### Heating settings
 
 Under **Settings & diagnostics**, you can change:
@@ -65,6 +135,8 @@ Under **Settings & diagnostics**, you can change:
 | Keep-hot threshold | 60 seconds |
 | Parked nozzle standby temperature | 130°C |
 
+<img src="images/screenshots/thermal-settings.webp" width="339" alt="Multi temperature management settings showing 20 seconds preheat lead, 60 seconds keep-hot threshold and 130 degrees Celsius standby">
+
 The plugin uses estimated movement and tool reuse times, not live temperature feedback. It preserves first-layer and normal-layer temperature settings and schedules the heaters and fans for the M1D. Adjust these settings to your nozzle, material and printer, and reslice after applying changes. Do not assume a shorter lead time automatically makes prints faster.
 
 ### Different nozzle diameters (experimental)
@@ -73,6 +145,17 @@ Nozzle configuration controls are disabled by default. If you have different siz
 
 Copy and Mirror require matching nozzle diameters. Single remaps the logical slicing nozzle to the physical tool chosen. Review the native configuration after applying changes; use a disposable preset initially. Return to Multi and use **Restore original preset & stop management** when you're done, before saving your machine preset. Restore your own backup if an older session lacks original values.
 
+<details>
+<summary>Nozzle configuration and advanced settings screenshots</summary>
+
+| Nozzle configuration | Advanced settings |
+| :---: | :---: |
+| <img src="images/screenshots/nozzle-configuration.webp" width="300" alt="Individual T0 through T6 nozzle diameter selectors and suggested layer ranges"> | <img src="images/screenshots/mixed-nozzle-settings.webp" width="300" alt="Advanced nozzle settings for layer height limits, mixed nozzle process assignments and recovery tools"> |
+
+The advanced controls can optionally adjust feature tool assignments and line-width representation. Review the changes before applying them.
+
+</details>
+
 ### Exporting and sending prints
 
 Use the M1D G-code Processing pipeline, then Export G-code file with any filename you prefer. Check for the version and SUCCESS comments described in the README. If they are absent, stop and correct the process setting.
@@ -80,6 +163,19 @@ Use the M1D G-code Processing pipeline, then Export G-code file with any filenam
 Native Send to Printer uses OrcaSlicer's own connection; the plugin does not handle upload status or delivery. Start by reviewing a local export, then test network sending under supervision. Native preview may show the original rather than the processed G-code.
 
 Optional adjusted statistics estimate filament use and cost for paired modes; they are not measured print times.
+
+<details>
+<summary>Export progress and paired-mode statistics screenshots</summary>
+
+**Processing progress** — The panel displays progress while the plugin analyzes and processes the exported G-code.
+
+<img src="images/screenshots/export-processing.webp" width="355" alt="M1D Controls progress bar showing motion analysis">
+
+**Last exported file** — In Copy and Mirror, the panel adjusts the filament estimate for both parts without doubling OrcaSlicer's time estimate. Additional heater waits are not included.
+
+<img src="images/screenshots/paired-print-statistics.webp" width="850" alt="Mirror mode export showing 13.47 grams in OrcaSlicer's estimate and 26.94 grams in the adjusted paired-mode statistics">
+
+</details>
 
 ### Updating and restoring
 
